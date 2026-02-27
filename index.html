@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Quest For Your Heart</title>
+    <meta name="description" content="A unique interactive love game meant just for you.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated background elements container -->
+    <div id="bgCanvas"></div>
+
+    <div id="app">
+        <!-- Interactive Game Canvas -->
+        <canvas id="gameCanvas"></canvas>
+        
+        <!-- Welcome Screen -->
+        <div id="startScreen" class="screen active">
+            <div class="glass-card">
+                <div class="card-icon pulse">💝</div>
+                <h1 class="title">Love Catcher</h1>
+                <p class="subtitle">I've scattered pieces of my heart. Guide the basket to catch them all, but watch out for distractions!</p>
+                <button id="startBtn" class="btn primary-btn">Begin Journey</button>
+            </div>
+        </div>
+
+        <!-- In-Game UI Overlay -->
+        <div id="gameUI" class="screen hidden">
+            <div class="score-board">
+                <span>Our Love Meter: <span id="scoreDisplay">0</span>%</span>
+                <div class="progress-bar-container">
+                    <div id="progressBar"></div>
+                </div>
+            </div>
+            <div class="instructions">
+                Catch ❤️ and 🌸 | Avoid ⏰
+            </div>
+        </div>
+
+        <!-- Celebration/Win Screen -->
+        <div id="winScreen" class="screen hidden">
+            <div class="glass-card secret-message">
+                <h2 class="title" style="font-size: 3rem;">My Heart is Yours</h2>
+                <div class="message-content">
+                    <p>You caught every single piece! 💖</p>
+                    <p>Thank you for playing this silly little game I made for you.</p>
+                    <p>Life is an incredible adventure with you by my side. You mean everything to me, and I love you more with every passing day.</p>
+                </div>
+                <button id="restartBtn" class="btn secondary-btn">Play Again</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
